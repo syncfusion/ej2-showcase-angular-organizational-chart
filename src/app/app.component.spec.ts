@@ -26,10 +26,10 @@ describe('AppComponent', () => {
     expect(app.title).toEqual('Orgchart');
   });
 
-  it('should render title', () => {
+  it('should render the page heading', () => {
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('.content span')?.textContent).toContain('Orgchart app is running!');
+    expect(compiled.querySelector('h1')?.textContent).toBe('Angular Org Chart Creator');
   });
 });
